@@ -1,0 +1,4 @@
+import { unlinkSync,existsSync } from 'node:fs';
+import path from 'node:path';
+import { all,run,dataRoot,id,now } from './db';
+export function cleanup(){let removed=0,failed=0;for(const file of all('SELECT * FROM files WHERE deleted=0 AND delete_after<=?',now())){try{const target=path.resolve(dataRoot,'files',file.path);if(path.dirname(target)!==path.resolve(dataRoot,'files'))throw Error('Invalid storage path');if(existsSync(target))unlinkSync(target);if(existsSync(target))throw Error('Deletion not confirmed');run('UPDATE files SET deleted=1 WHERE id=?',file.id);run('INSERT INTO cleanup_log VALUES(?,?,?,?)',id(),file.id,'deleted',now());removed++;}catch{run('INSERT INTO cleanup_log VALUES(?,?,?,?)',id(),file.id,'failed',now());failed++;}}run('DELETE FROM sessions WHERE expires<?',now());run('DELETE FROM limits WHERE expires<?',Date.now());return {removed,failed};}

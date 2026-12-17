@@ -1,0 +1,54 @@
+@font-face{font-family:Inter;src:url('assets/inter-variable.ttf') format('truetype');font-weight:100 900;font-display:swap}
+:root{font-family:Inter,Arial,sans-serif;background:#e3e3e1;font-optical-sizing:none}
+.page{background:#fefefe}
+.brand{font-size:30px;font-weight:800;letter-spacing:-1.5px}
+nav button{font-weight:600;font-size:18px;letter-spacing:-.6px}
+.start-free{padding:10px 21px}
+.hero h1{font-family:Inter,Arial,sans-serif;font-size:84px;font-weight:700;letter-spacing:-4px;line-height:1;transform:scaleX(1.015)}
+.subtitle{margin-top:17px;font-size:25px;letter-spacing:0}
+.no-app{font-size:17px;letter-spacing:-.6px;padding:7px 13px;top:103px}
+.hero-cta{font-size:32px;font-weight:750;letter-spacing:-1.7px;width:315px;height:68px}
+.cta-wrap{margin-top:36px}
+.cta-stars{position:absolute;left:24px;top:15px}.hero-cta{padding-left:37px}
+.tag{font-size:17px;font-weight:550;padding:5px 10px;letter-spacing:-.7px;border-width:1.7px}
+.card h2{font-size:41px;font-weight:700;letter-spacing:-1.7px;margin-top:21px;margin-bottom:12px}
+.owner-card h2{font-size:38px;letter-spacing:-1.7px}
+.card p{font-size:22px;letter-spacing:0;line-height:1.23}
+.upload-card{background:linear-gradient(120deg,#1b1d20,#161719)}
+.owner-card{background:linear-gradient(120deg,#d9fc87,#d6ff80)}
+.queue-copy h2{margin-top:0}.queue-copy{bottom:43px}
+.reference-art{display:block;overflow:hidden;pointer-events:none}
+.lime-shape{width:88px;height:77px;left:165px;top:214px}
+.blue-heart{width:78px;height:72px;right:76px;top:211px}
+.mascot{width:100px;height:98px;right:-58px;top:19px;transform:rotate(3deg);clip-path:polygon(0 27%,22% 15%,45% 10%,69% 2%,81% 7%,91% 35%,98% 65%,94% 81%,80% 95%,61% 96%,48% 85%,47% 99%,36% 95%,36% 81%,15% 68%,4% 54%)}
+.file-fan{width:404px;height:166px;left:50%;bottom:0;transform:translateX(-50%)}
+.queue-tokens{width:251px;height:205px;right:8px;top:14px}
+.queue-rays{display:none}
+.printer{width:234px;height:182px;right:25px;bottom:0;clip-path:polygon(0 8%,72% 8%,83% 0,100% 0,100% 100%,0 100%)}
+.printer-rays{display:none}
+.dark-square{box-shadow:none}
+@media(min-width:801px) and (max-width:1300px){
+ .hero h1{font-size:6vw}.lime-shape{left:12.5%}.blue-heart{right:5.6%}
+ .card h2{font-size:3vw}.owner-card h2{font-size:2.7vw}.card p{font-size:1.7vw}
+ .file-fan{width:100%;height:auto;aspect-ratio:404/166}.queue-tokens{width:65%;height:auto;aspect-ratio:251/205}
+ .printer{width:60%;height:auto;aspect-ratio:234/182}
+}
+@media(max-width:800px){
+ .hero h1{font-size:7.7vw;letter-spacing:-2.7px}.brand{font-size:25px}nav button{font-size:14px}
+ .subtitle{font-size:19px;margin-top:38px}.no-app{top:137px;font-size:11px}
+ .hero-cta{font-size:26px;width:255px;height:62px}.cta-stars{left:16px}
+ .lime-shape{width:64px;height:56px;left:0;top:215px}.blue-heart{width:64px;height:59px;right:0;top:216px}
+ .mascot{width:90px;height:88px;right:-48px;top:15px}
+ .card h2{font-size:34px}.owner-card h2{font-size:32px}.card p{font-size:19px}
+ .file-fan{width:360px;height:148px;left:50%;bottom:0}.queue-tokens{width:230px;height:188px;right:10px;top:10px}
+ .printer{width:234px;height:182px;right:15px;bottom:0}
+}
+@media(max-width:450px){
+ .brand{font-size:22px}nav button{font-size:12px}.start-free{padding:9px 12px}
+ .hero h1{font-size:8.4vw;letter-spacing:-1.9px}.no-app{top:128px;font-size:10px}
+ .subtitle{font-size:17px;margin-top:36px}.hero-cta{width:229px;font-size:25px}
+ .lime-shape{width:53px;height:46px;left:-8px;top:233px}.blue-heart{width:53px;height:49px;right:-9px;top:216px}
+ .mascot{width:80px;height:78px;right:-35px;top:23px}.owner-card h2{font-size:29px}
+ .file-fan{width:100%;height:auto;aspect-ratio:404/166}
+ .queue-tokens{width:215px;height:176px;right:4px;top:15px}
+}

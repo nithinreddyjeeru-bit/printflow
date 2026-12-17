@@ -1,0 +1,3 @@
+export const brand = {name:'PrintFlow',company:'MECHEEN',tagline:'Printing made effortless.',description:'Fast QR-based printing. Upload and print in minutes.',contactEmail:process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',url:process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',timezone:'Asia/Kolkata'};
+export const plans = [{id:'basic',name:'Basic',price:199,staff:1,branches:1},{id:'pro',name:'Pro',price:399,staff:5,branches:1},{id:'business',name:'Business',price:699,staff:15,branches:3}];
+export const money = (paise:number) => new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(paise/100);
