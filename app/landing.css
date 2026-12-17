@@ -74,3 +74,34 @@ html:has(.landing),body:has(.landing){background:#fff!important}
 body:has(.landing){padding-top:24px!important}
 .landing .page{background:#fff;border-radius:0}
 @media(max-width:800px){body:has(.landing){padding-top:12px!important}}
+/* Compact audience cards for phones and small tablets. */
+@media(max-width:800px){
+.landing .features{gap:12px}
+.landing .features .card{height:auto;min-height:155px;padding:19px 135px 19px 19px;border-radius:21px}
+.landing .features .tag{font-size:10px;letter-spacing:0;padding:4px 7px;border-width:1px;border-radius:7px}
+.landing .features .card h2{font-size:22px;line-height:1.15;letter-spacing:-.6px;white-space:normal;margin:11px 0 7px}
+.landing .features .card p{font-size:12px;line-height:1.5;max-width:none}
+.landing .features .queue-copy{position:static}
+.landing .features .file-fan,.landing .features .queue-tokens,.landing .features .printer{position:absolute;width:125px;height:125px;left:auto;right:6px;top:50%;bottom:auto;transform:translateY(-50%);max-width:none;aspect-ratio:auto}
+.landing .features .queue-rays,.landing .features .printer-rays{display:none}
+}
+@media(max-width:350px){
+.landing .features .card{min-height:150px;padding:17px 109px 17px 17px}
+.landing .features .card h2{font-size:20px}
+.landing .features .card p{font-size:11px}
+.landing .features .file-fan,.landing .features .queue-tokens,.landing .features .printer{width:103px;height:103px;right:3px}
+}
+/* Swipeable audience cards keep all three in one horizontal row on mobile. */
+@media(max-width:800px){
+.landing .features{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;padding:0 0 10px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#b4c59b transparent}
+.landing .features .card{flex:0 0 85%;min-width:0;min-height:175px;padding:18px 112px 18px 18px;scroll-snap-align:start;scroll-snap-stop:always}
+.landing .features .card h2{font-size:21px;white-space:normal}
+.landing .features .card p{font-size:12px}
+.landing .features .file-fan,.landing .features .queue-tokens,.landing .features .printer{width:105px;height:105px;right:3px}
+}
+@media(max-width:350px){
+.landing .features .card{flex-basis:90%;padding:16px 94px 16px 16px;min-height:175px}
+.landing .features .card h2{font-size:19px}
+.landing .features .card p{font-size:11px}
+.landing .features .file-fan,.landing .features .queue-tokens,.landing .features .printer{width:90px;height:90px;right:1px}
+}
