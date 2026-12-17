@@ -179,7 +179,7 @@ export function Marketing(){
 
    <section className="m-section" id="pricing">
     <Heading kicker="A LITTLE INVESTMENT. A LOT LESS ADMIN." title="Your shop. Your pace. Your plan." copy={<>Start with a 14-day trial.<br/>No automatic charges.</>}/>
-    <div className="m-pricing">
+    <div className="m-mobile-plan-features"><b>Included in every plan</b><p>Shop QR & uploads · Print queue & settings · Order tracking · Verified payments & receipts · Order history & revenue</p></div><div className="m-pricing">
      {plans.map((p,i)=>(
       <article className={i===1?'featured':''} key={p.id}>
        <div className="m-plan-title"><h3>{p.name}</h3>{i===1&&<span>ROOM TO GROW</span>}</div>
@@ -256,4 +256,5 @@ export function Marketing(){
   </div>
  );
 }
+
 
