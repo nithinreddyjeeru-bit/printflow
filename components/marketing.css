@@ -87,3 +87,46 @@
 }
 @media(max-width:350px){#features .m-feature{padding:13px;min-height:240px}#features .m-feature h3{font-size:16px}#features .m-lime{min-height:200px}#features .m-upload-mini{width:110px}#features .m-lime h3{font-size:19px}#features .m-settings-card .m-settings{left:10px;transform:scale(.53) rotate(4deg)}#features .m-queue img{width:125px;height:125px}#features .m-dark .m-lock-art{transform:scale(.55)}#features .m-revenue{min-height:190px}.m-faq h2{font-size:25px}.m-final h2{font-size:32px}.m-final img{width:105px;height:105px}.m-final{min-height:260px}}
 @media(max-width:600px){#features .m-queue img{width:115px;height:115px;right:8px;bottom:5px}.m-showcase{padding:22px 12px 14px;margin-top:32px}.m-showcase .m-heading{margin-bottom:18px}.m-showcase h2{font-size:26px}.m-showcase .m-heading p{font-size:11px;margin-top:10px}.m-dash-main{padding:10px}.m-widgets{margin:12px 0;gap:5px}.m-widgets>div{min-height:75px;padding:8px}.m-widgets strong{font-size:18px;margin-top:7px}.m-order-row{padding:10px 0}.m-order-toolbar{margin:12px 0 8px}.m-table-head{padding:7px 0}.m-demo-bottom{margin-top:10px}.m-section:not(#features):not(#pricing):not(.m-comparison){padding-top:32px}}
+/* Phone cards use a readable text column beside a contained illustration. */
+@media(max-width:600px){
+#features .m-bento{display:flex;flex-direction:column;gap:12px}
+#features .m-feature{display:block;min-height:165px;padding:22px 145px 22px 20px;border-radius:22px}
+#features .m-feature h3{font-size:20px;line-height:1.18;letter-spacing:-.6px;margin:10px 0 8px;max-width:none}
+#features .m-feature p{font-size:12px;line-height:1.55;max-width:none}
+#features .m-icon{font-size:8px;letter-spacing:1px}
+#features .m-lime{min-height:190px;padding-right:145px}
+#features .m-lime h3{font-size:22px}
+#features .m-upload-mini{position:absolute;right:14px;top:27px;width:115px;margin:0}
+#features .m-upload-mini svg{width:60px;margin-bottom:10px}
+#features .m-upload-mini>span{font-size:7px;padding:8px 5px}
+#features .m-queue img{position:absolute;width:130px;height:130px;right:6px;bottom:14px}
+#features .m-settings-card .m-settings{position:absolute;left:auto;right:12px;bottom:30px;width:205px;transform:scale(.57) rotate(4deg);transform-origin:bottom right;margin:0}
+#features .m-dark{min-height:190px}
+#features .m-dark .m-lock-art{position:absolute;left:auto;right:0;bottom:20px;transform:scale(.63);transform-origin:bottom right;margin:0}
+#features .m-tracking{min-height:205px;padding:20px}
+#features .m-tracking h3{margin-top:10px}
+#features .m-track{position:relative;transform:none;margin:16px 0 0;padding:12px;box-shadow:none;border-radius:12px}
+#features .m-track>span{display:flex;font-size:9px;align-items:center}
+#features .m-track b{margin:0;font-size:8px;max-width:none}
+#features .m-track>div{margin:12px 0 6px;font-size:13px}
+#features .m-track small{font-size:8px}
+#features .m-revenue{display:flex;min-height:170px;padding:20px;gap:16px}
+#features .m-chart{width:40%;padding:0}
+#features .m-chart>div{height:65px;gap:6px}
+#features .m-chart strong{font-size:20px}
+#features .m-chart strong small{font-size:8px}
+#features .m-revenue h3{font-size:20px}
+.m-heading .m-kicker{line-height:1.5}
+.m-pricing>article{position:relative;padding:20px}.m-pricing .m-price{font-size:34px;margin:14px 0}.m-pricing ul{display:grid;grid-template-columns:1fr;line-height:1.8;font-size:12px;gap:4px}.m-pricing .m-button{min-height:44px}
+.m-faq-item button{min-height:52px;font-size:13px}.m-faq-answer p{font-size:13px}
+}
+@media(max-width:350px){
+#features .m-feature{padding-left:17px;padding-right:120px;min-height:180px}
+#features .m-feature h3{font-size:19px}#features .m-feature p{font-size:11px}
+#features .m-upload-mini{right:10px;width:95px}#features .m-upload-mini svg{width:54px}
+#features .m-queue img{width:110px;height:110px;right:4px;bottom:25px}
+#features .m-settings-card .m-settings{right:8px;bottom:35px;transform:scale(.48) rotate(4deg)}
+#features .m-dark .m-lock-art{transform:scale(.53);bottom:25px}
+#features .m-tracking,#features .m-revenue{padding:17px}
+#features .m-revenue h3{font-size:18px}
+}
